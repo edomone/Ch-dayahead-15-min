@@ -105,4 +105,4 @@ python run_all.py
 
 ## Autore
 
-**Edoardo** – Laurea magistrale in Ingegneria Energetica, Politecnico di Milano · [LinkedIn](#) · [GitHub](#)
+**Edoardo Moneta** – Laurea magistrale in Ingegneria Energetica, Politecnico di Milano · [LinkedIn](#) · [GitHub](#)
