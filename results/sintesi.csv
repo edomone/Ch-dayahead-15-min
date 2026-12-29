@@ -1,0 +1,9 @@
+,valore
+spread_intra_orario_medio_CH_post,25.61
+uplift_batteria_medio_eur_giorno,41.8
+uplift_batteria_totale_pct,33.2
+giorni_batteria,49
+forecast_test_from,2026-12-02
+forecast_mae_naive_d1,33.48
+forecast_mae_ml,32.01
+forecast_skill_vs_naive_pct,4.38
