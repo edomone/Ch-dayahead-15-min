@@ -5,11 +5,11 @@
 ![Data](https://img.shields.io/badge/Data-ENTSO--E-1F5F8B)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-Since **delivery day 4 November 2026**, the Swiss day-ahead auction (EPEX SPOT, 11:00) sets the electricity price **every 15 minutes instead of every hour**: from 24 to 96 prices per day. In the coupled EU markets (SDAC) the same switch took place on 1 October 2025.
+Since **delivery day 4 November 2026**, the Swiss day-ahead auction (EPEX SPOT, 11:00) sets the electricity price **every 15 minutes instead of every hour**: from 24 to 96 prices per day. In the coupled EU markets (SDAC) the same switch took place one year earlier, on 1 October 2025.
 
-This project uses public ENTSO-E data to answer two questions:
-1. **What can be seen in the prices** after the switch?
-2. **How much is the flexibility worth** that the new granularity makes it possible to exploit?
+This project starts from public ENTSO-E data to answer two questions:
+1. **What changed in the electricity prices** after the switch?
+2. **How much is the flexibility** enabled by this new granularity worth?
 
 📄 Full write-up of method, data and results (in Italian): [`docs/Prospetto_DayAhead_CH_15min.pdf`](docs/Prospetto_DayAhead_CH_15min.pdf)
 
