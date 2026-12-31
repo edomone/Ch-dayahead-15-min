@@ -11,11 +11,9 @@ This project starts from public ENTSO-E data to answer two questions:
 1. **What changed in the electricity prices** after the switch?
 2. **How much is the flexibility** enabled by this new granularity worth?
 
-📄 Full write-up of method, data and results (in Italian): [`docs/Prospetto_DayAhead_CH_15min.pdf`](docs/Prospetto_DayAhead_CH_15min.pdf)
-
 ---
 
-## At a glance
+## In a nutshell
 
 | Indicator (ENTSO-E data, 1 Sep – 22 Dec 2026) | Value |
 |---|---|
@@ -29,11 +27,11 @@ This project starts from public ENTSO-E data to answer two questions:
 
 ## The idea in one figure
 
-With the hourly market, each hour had a single price (grey). Now each quarter-hour has its own (blue), and within the same hour the differences can be large: in the example, between 16:00 and 17:00 the price goes from about 360 to over 530 EUR/MWh.
+In a regime of hourly market, each hour had a single price (grey). Now each quarter-hour has its own price (blue), and within the same hour the differences can be large: in the example, between 16:00 and 17:00 the price goes from about 360 to over 530 EUR/MWh.
 
 ![Concept: hourly vs quarter-hourly prices](figures/00_concetto_15min.png)
 
-The project measures this variation systematically, compares it with Germany (already at 15 minutes) and asks who gains and who loses from it.
+The project systematically measures this variation, compares it with Germanan market (already at 15 minutes) and asks who gains and who loses from it.
 
 ---
 
