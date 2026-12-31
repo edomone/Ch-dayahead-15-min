@@ -185,4 +185,4 @@ Ch-dayahead-15-min/
 
 ## Author
 
-**Edoardo Moneta** – MSc in Energy Engineering, Politecnico di Milano · [LinkedIn](#) · [GitHub](https://github.com/edomone)
+**Edoardo Moneta** – MSc in Energy Engineering, Politecnico di Milano · [LinkedIn](https://www.linkedin.com/in/edoardo-moneta) · [GitHub](https://github.com/edomone)
