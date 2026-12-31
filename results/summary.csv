@@ -1,0 +1,9 @@
+,value
+intra_hour_spread_mean_CH_post_eur_mwh,25.61
+battery_uplift_mean_eur_day,41.8
+battery_uplift_total_pct,33.2
+battery_days,49
+forecast_test_from,2026-12-02
+forecast_mae_naive_d1,33.48
+forecast_mae_ml,32.01
+forecast_skill_vs_naive_pct,4.38
